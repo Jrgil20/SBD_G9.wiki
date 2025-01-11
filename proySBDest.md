@@ -1,7 +1,7 @@
 ```
 Prof. Lúcia Cardoso (septiembre, 2024) pág 1
 ```
-# EL NEGOCIO INTERNACIONAL DE LAS FLORES^12
+# EL NEGOCIO INTERNACIONAL DE LAS FLORES
 
 En todas las culturas alrededor del mundo, hasta donde se tienen registros históricos, las
 flores han provisto información emocional entre los seres humanos. En las cuevas de
@@ -60,14 +60,14 @@ pujan ante una impresionante y variadísima cantidad de plantas de jardín y de 
 cultivadas en la misma Holanda o importadas de otros países. Cerca del 80% de las
 flores que pasan por esta subasta son enviadas fuera del país.
 
-**EL NEGOCIO DE LAS SUBASTAS**
+## **EL NEGOCIO DE LAS SUBASTAS**
 
 Holanda es el país con la mayor tradición en la exportación de flores a través de
 subastas del mundo. Las compañías que llevan a cabo este negocio tienen una
 estructura y funcionamiento particular que ha permitido que este negocio maneje
 millones de euros y sea una de las fuentes de ingresos mayores de este país.
 
-**Compañías Subastadoras**
+### **Compañías Subastadoras**
 
 Son las compañías cuyo negocio principal es controlar el mercado de subastas de
 flores. Una de las mas grandes de Holanda es FloraHolland.
@@ -94,7 +94,7 @@ Cada compañía subastadora trabaja con un grupo de empresas productoras y
 empresas compradoras afiliadas. Tanto productores como compradores pueden estar
 afiliados a más de una empresa subastadora.
 
-**Productores**
+### **Productores**
 
 Los productores son compañías ubicadas en los países antes mencionados que
 diariamente envian sus flores para ser subastadas por las compañías holandesas. De
@@ -147,7 +147,7 @@ contrato también puede ser cancelado si se incumple cualquiera de las condicion
 acordadas. Las condiciones anteriores aplican por igual a la relación con cualquiera de
 las subastadoras holandesas.
 
-**Subastas**
+### **Subastas**
 
 En cada sucursal diariamente, 5 días a la semana (lunes a viernes) en un horario
 comprendido entre las 8:00 am y las 3:00 pm se llevan a cabo las subastas
@@ -191,7 +191,7 @@ Al finalizar la jornada diaria cada comprador recibe su factura con todos los de
 sus compras (lotes, precios de adquisición y especificaciones de envío si es requerido).
 Siempre que el comprador solicita envío hay un 10% de recargo sobre el total.
 
-**Flores**
+## **Flores**
 
 Para cada productor es necesario conocer su catálogo de flores y sus características.
 Para los compradores finales que van a una floristería sería muy interesante que
@@ -199,14 +199,14 @@ contaran con la posibilidad de acceder a información como significado de una fl
 dependiendo de cada ocasión que flor o combinación de ellas regalar... A
 continuación algunos ejemplos de la información necesaria:
 
-Un ejemplo de catálogo de un productor:
+### Un ejemplo de catálogo de un productor:
 
 ```
 LG Flowers
 ```
 Catálogo de gerberas (margaritas africanas)
 
-## BONNI PINKY DREAM ALISTAIR
+>  BONNI PINKY DREAM ALISTAIR
 
 **vbn no.107283 vbn no.103644 vbn no.**
 
@@ -237,51 +237,51 @@ estándares de calidad mundial (es equivalente a una certificación de calidad).
 código es único para cada tipo de flor (género o especie) producida y no se repite
 entre productores (es equivalente a una cédula de identidad del producto).
 
-Significado de las Flores
+### Significado de las Flores
 
 Por siglos las flores han sido las más fieles traductoras de los sentimientos más difíciles de
 expresar de los seres humanos, son tantas clases de flores como sentimientos y
 sensaciones hay en el mundo y cada una expresa de manera exacta lo que ni siquiera
 las palabras han logrado. Algunos ejemplos:
 
-**Clavel:** Significa distinción y nobleza.
-**Gardenia** : Es muestra de alegría.
-**Rosas:** En general simbolizan amor, magia, pasión y delicadeza. Representan belleza y
-perfección.
-**Margarita:** es inocencia y pureza. Está relacionada con la niñez. También puede
-significar amistad.
-**Tulipán:** Simboliza amor desesperado si es amarillo, si es rojo es una sutil declaración de
-amor. En general, respeto y fidelidad.
-**Jazmín:** Simboliza sensualidad.
-**Azucena:** Pureza e inocencia.
-**Violeta:** Simboliza esperanza.
-**Geranio:** Es netamente amistad.
-**Hortensia:** Es frialdad.
-**Orquídea:** Es símbolo de belleza.
-**Girasol:** Adoración.
-**...**
+> **Clavel:** Significa distinción y nobleza.
+> **Gardenia** : Es muestra de alegría.
+> **Rosas:** En general simbolizan amor, magia, pasión y delicadeza. Representan belleza y
+> perfección.
+> **Margarita:** es inocencia y pureza. Está relacionada con la niñez. También puede
+> significar amistad.
+> **Tulipán:** Simboliza amor desesperado si es amarillo, si es rojo es una sutil declaración de
+> amor. En general, respeto y fidelidad.
+> **Jazmín:** Simboliza sensualidad.
+> **Azucena:** Pureza e inocencia.
+> **Violeta:** Simboliza esperanza.
+> **Geranio:** Es netamente amistad.
+> **Hortensia:** Es frialdad.
+> **Orquídea:** Es símbolo de belleza.
+> **Girasol:** Adoración.
+> **...**
 
-**Significado de las flores de la A a la Z:**
+### **Significado de las flores de la A a la Z:**
 
-**A**
-Ajenjo: De color blanco, muestra amargura. "Me causa una gran pena"
-Acacia: De color amarillo trasmite seguridad. "Nadie sabe que te quiero."
-Acanto: Amor por el arte. “Nada podrá separarnos”.
-Aciano: Timidez. “No oso confesarte mi amor por ti”
-Acónito: Falsa seguridad. Desconfía de quien te la regale
-Adonis: Pena de amor. "Mi corazón está herido."
-Albahaca: Odio. "Aún recuerdo tu desprecio."
-Aster: Amor confiado. "Creo plenamente en ti."
-Azalea: Alegría de amar. "Mi corazón es feliz."
-**...
-G**
-Gardenias: Sinceridad.
-Genistas: Preferencia: “No puedes amar a dos a la vez”
-Gentiana: Dolor, huída: “Me haces sufrir, necesito dejarlo”
-Geranios: Rojos son sentimientos de amor: “No dejo de pensar en ti”. Rosas o blancos
-son amor poético, mientras que color carne es sentimiento de amor: “Me alegro de
-estar cerca de ti”
-Girasoles: Salud y fidelidad.
+> **A**
+>>  Ajenjo: De color blanco, muestra amargura. "Me causa una gran pena"
+> > Acacia: De color amarillo trasmite seguridad. "Nadie sabe que te quiero."
+> > Acanto: Amor por el arte. “Nada podrá separarnos”.
+> > Aciano: Timidez. “No oso confesarte mi amor por ti”
+> > Acónito: Falsa seguridad. Desconfía de quien te la regale
+> > Adonis: Pena de amor. "Mi corazón está herido."
+> > Albahaca: Odio. "Aún recuerdo tu desprecio."
+> > Aster: Amor confiado. "Creo plenamente en ti."
+> > Azalea: Alegría de amar. "Mi corazón es feliz."
+> > **...
+> G**
+> > Gardenias: Sinceridad.
+> > Genistas: Preferencia: “No puedes amar a dos a la vez”
+> > Gentiana: Dolor, huída: “Me haces sufrir, necesito dejarlo”
+> > Geranios: Rojos son sentimientos de amor: “No dejo de pensar en ti”. Rosas o blancos
+> > son amor poético, mientras que color carne es sentimiento de amor: “Me alegro de
+> > estar cerca de ti”
+> > Girasoles: Salud y fidelidad.
 
 
 ```
@@ -296,40 +296,40 @@ Significado del Color de las Flores
 Los colores tienen un impacto significativo sobre nosotros y nuestras reacciones y
 comportamientos.
 
-**Blanco:** Pureza, inocencia, la perfección, la esperanza. Las flores blancas son
-magníficas, únicas, y no tradicionales. Son perfectas para una nueva relación o para
-decir a tu pareja lo perfecta que es para ti. También son las flores para expresar la
-pureza de tu amor. Buenas ideas son rosas u orquídeas blancas.
-**Rojo:** El amor, la pasión, el deseo, el erotismo. El rojo es el color tradicional del amor y del
-romance. Una docena de rosas rojas es el clásico regalo romántico.
-**Rojo Intenso:** Belleza y Amor.
-**Blanco y Rojo:** Unión, amor eterno. Las flores rojas y blancas son una combinación
-llamativa y que encarnan todos los sentimientos y emociones de un verdadero vínculo.
-**Rosado:** Romance, dulzura, alegría. Es el color femenino por excelencia. Las rosas
-rosadas son perfectas como regalo romántico, y representan la ingenuidad, bondad,
-ternura, buen sentimiento y ausencia de todo mal.
-**Amarillo:** Amistad, alegría, felicidad. Si quieres hacer las cosas más lentas es el color a
-enviar, el amarillo es el color de la amistad. Irradia siempre en todas partes y sobre toda
-las cosas, es el color de la luz.
-**Amarillo y Rojo:** Enamoramiento, el inicio de un nuevo romance. El amarillo simboliza su
-amistad actual y el rojo indica que deseas avanzar hacia una nueva relación.
-**Naranja:** Fascinación, el calor, la felicidad. El naranja es un color fuerte, cálido que
-muestra la fascinación o intriga.
-**Melocotón:** Sabiduría, gratitud, reconocimiento. El Melocotón es un tono de naranja y
-rosa que representan a la vez el romanticismo de las rosas y el calor y la gratitud del
-anaranjado. Se trata de un color perfecto para mostrar amor y reconocimiento.
-**Verde:** Armonía, la fecundidad, la riqueza. El verde es un color rico y fresco, perfecto
-para la pareja armoniosa. Es el color de la esperanza. Y puede expresar: naturaleza,
-juventud, deseo, descanso, equilibrio.
-**Azul:** La estabilidad, la confianza, tranquilidad. El Azul es el color de la paz y la
-estabilidad. Es fresco y relajante. Es el color del cielo y del mar. Es un color reservado y
-que parece que se aleja. Puede expresar confianza, reserva, armonía, afecto, amistad,
-fidelidad y amor.
-**Violeta/Lavanda:** Es el color que indica ausencia de tensión. Puede significar: calma,
-autocontrol, dignidad, aristocracia. A menudo se le asocia con la nobleza, es un color
-perfecto para un amor de mucho tiempo.
+* **Blanco:** Pureza, inocencia, la perfección, la esperanza. Las flores blancas son
+* magníficas, únicas, y no tradicionales. Son perfectas para una nueva relación o para
+* decir a tu pareja lo perfecta que es para ti. También son las flores para expresar la
+* pureza de tu amor. Buenas ideas son rosas u orquídeas blancas.
+* **Rojo:** El amor, la pasión, el deseo, el erotismo. El rojo es el color tradicional del amor y del
+* romance. Una docena de rosas rojas es el clásico regalo romántico.
+* **Rojo Intenso:** Belleza y Amor.
+* **Blanco y Rojo:** Unión, amor eterno. Las flores rojas y blancas son una combinación
+* llamativa y que encarnan todos los sentimientos y emociones de un verdadero vínculo.
+* **Rosado:** Romance, dulzura, alegría. Es el color femenino por excelencia. Las rosas
+* rosadas son perfectas como regalo romántico, y representan la ingenuidad, bondad,
+* ternura, buen sentimiento y ausencia de todo mal.
+* **Amarillo:** Amistad, alegría, felicidad. Si quieres hacer las cosas más lentas es el color a
+* enviar, el amarillo es el color de la amistad. Irradia siempre en todas partes y sobre toda
+* las cosas, es el color de la luz.
+* **Amarillo y Rojo:** Enamoramiento, el inicio de un nuevo romance. El amarillo simboliza su
+* amistad actual y el rojo indica que deseas avanzar hacia una nueva relación.
+* **Naranja:** Fascinación, el calor, la felicidad. El naranja es un color fuerte, cálido que
+* muestra la fascinación o intriga.
+* **Melocotón:** Sabiduría, gratitud, reconocimiento. El Melocotón es un tono de naranja y
+* rosa que representan a la vez el romanticismo de las rosas y el calor y la gratitud del
+* anaranjado. Se trata de un color perfecto para mostrar amor y reconocimiento.
+* **Verde:** Armonía, la fecundidad, la riqueza. El verde es un color rico y fresco, perfecto
+* para la pareja armoniosa. Es el color de la esperanza. Y puede expresar: naturaleza,
+* juventud, deseo, descanso, equilibrio.
+* **Azul:** La estabilidad, la confianza, tranquilidad. El Azul es el color de la paz y la
+* estabilidad. Es fresco y relajante. Es el color del cielo y del mar. Es un color reservado y
+* que parece que se aleja. Puede expresar confianza, reserva, armonía, afecto, amistad,
+* fidelidad y amor.
+* **Violeta/Lavanda:** Es el color que indica ausencia de tensión. Puede significar: calma,
+* autocontrol, dignidad, aristocracia. A menudo se le asocia con la nobleza, es un color
+* perfecto para un amor de mucho tiempo.
 
-**Compradores**
+## **Compradores**
 
 Los compradores son floristerías de cualquier país que compran en las subastas y
 venden a clientes finales que pueden ser compañías, otras floristerías y personas. Para
@@ -347,7 +347,7 @@ cada subasta.
 La unidad monetaria para todas las transacciones de compra y venta entre
 productores, compradores y clientes finales debe ser el euro.
 
-Un ejemplo de un comprador:
+### Un ejemplo de un comprador:
 
 **Flowers4Florists.com**
 Holanda
@@ -373,9 +373,9 @@ Girasoles
 
 **Rosas**
 
-En detalle ver la ficha de cada flor:
+### En detalle ver la ficha de cada flor:
 
-## ROSA AQUA
+ROSA AQUA
 
 Color: rosada
 Categoría: Rosas
@@ -388,7 +388,7 @@ Precio por flor: €1,
 ```
 Prof. Lúcia Cardoso (septiembre, 2024) pág 9
 ```
-## ROSA AQUA
+ ROSA AQUA
 
 Color: rosada
 Categoría: Rosas
@@ -430,7 +430,7 @@ las ventas logradas).
 ```
 Prof. Lúcia Cardoso (septiembre, 2024) pág 10
 ```
-**Condiciones generales para el diseño y la implementación del sistema de bases de
+## **Condiciones generales para el diseño y la implementación del sistema de bases de
 datos transaccional**
 
 De acuerdo a lo mencionado a lo largo del documento, cada equipo de proyecto
@@ -451,7 +451,7 @@ implementar debe estar unificado.**
 
 El sistema informático debe contemplar la automatización de lo siguiente:
 
-**Entrega 2 (Rúbrica 2):**
+### **Entrega 2 (Rúbrica 2):**
 
 1. **Control de la relación subastadores/productores/compradores** – manejo de
     contratos (subastadores y productores); control de pagos y comisiones
@@ -497,7 +497,7 @@ pertinentes. Cada equipo de proyecto debe diseñar una plantilla base que person
 reportes. Es un requisito que cada equipo de proyecto valide con el usuario sus propuestas de
 diseño para cada uno de los reportes anteriores.
 
-**Entrega 3 (Rúbrica 3):**
+### **Entrega 3 (Rúbrica 3):**
 
 1. **Ventas** (Floristerías) – generación de facturas; control de valoraciones de las
     flores; mantenimiento de los históricos de precios; control de ganancias y
